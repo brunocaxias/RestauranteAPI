@@ -1,3 +1,5 @@
+> **Retired — 2026-11-30.** This project is no longer maintained. The owner has discontinued further development while consolidating the portfolio. The repository is archived to preserve its source and history.
+
 # Restaurant API Architecture Study
 
 An educational .NET solution for explaining API layers, dependency injection,
